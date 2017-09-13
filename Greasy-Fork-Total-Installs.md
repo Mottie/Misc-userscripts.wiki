@@ -1,10 +1,12 @@
 A userscript that shows the total installs for any page on Greasy Fork.
 
-Works on the following pages:
-* Author
-* Scripts
-* Favorites
-* Sets
+* Works on the following pages:
+  * Author
+  * Scripts
+  * Favorites
+  * Sets
+* The number will be formatted to make it more readable (e.g. `1,234`).
+* Click [this link](https://raw.githubusercontent.com/Mottie/Misc-userscripts/master/greasy-fork-total-installs.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/33064-greasy-fork-total-installs) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/Greasy_Fork_Total_Installs).
 
 ## Screenshot
 
