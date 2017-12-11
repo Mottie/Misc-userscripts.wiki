@@ -8,10 +8,12 @@ A userscript that makes rare cryptokitty cattributes more noticeable.
 
 ## Screenshot
 
-Before
+### Before
+
 ![](https://user-images.githubusercontent.com/136959/33856435-c873cf4e-de8d-11e7-8c52-e67bda1feadd.png)
 
-After
+### After
+
 ![](https://user-images.githubusercontent.com/136959/33856428-c4a37b26-de8d-11e7-9770-4a02608b3681.png)
 
 ## Change Log
