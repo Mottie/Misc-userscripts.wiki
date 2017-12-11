@@ -4,7 +4,7 @@ A userscript that makes rare cryptokitty cattributes more noticeable.
   * The Cattribute labels will include a ranking of rarity based on the [cryptokittydex](https://cryptokittydex.com/cattributes) ranking.
   * Each label will include text `(rank/total)`.
   * Labels in the top half of the rankings will include a red border.
-* Click [this link](https://raw.githubusercontent.com/Mottie/Misc-userscripts/master/greasy-fork-total-installs.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/33064-greasy-fork-total-installs) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/Greasy_Fork_Total_Installs).
+* Click [this link](https://raw.githubusercontent.com/Mottie/Misc-userscripts/master/cryptokitty-rare-highlighter.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/36269-cryptokitty-rare-highlighter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/Cryptokitty_rare_highlighter).
 
 ## Screenshot
 
