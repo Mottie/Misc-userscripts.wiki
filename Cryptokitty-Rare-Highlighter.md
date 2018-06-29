@@ -1,22 +1,34 @@
 A userscript that makes rare cryptokitty cattributes more noticeable.
 
 * While viewing a specific cryptokitty page:
-  * The Cattribute labels will include a ranking of rarity based on the [cryptokittydex](https://cryptokittydex.com/cattributes) ranking.
-  * Each label will include text `(rank/total)`.
-  * Labels in the top half of the rankings will include a red border.
+  * The Cattribute labels will include the count of cattributes as shown on [cryptokittydex](https://cryptokittydex.com/cattributes).
+  * Cattribute names will be colored based on their rarity:
+    * Gold, if there are between 1 - 10 cats.
+    * Purple, if between 11 - 100 cats.
+    * Orange, if between 101 - 500 cats.
+    * Blue, if between 501 - 1,000 cats.
+    * Green, if between 1,001 - 10,000 cats.
+    * Silver, if between 10,001 - 100,000 cats.
+    * Black, if greater than 100,001 cats.
+  * Hover over the label count and it will display the date and time of the last update of the script from CryptoKittydex.
 * Click [this link](https://raw.githubusercontent.com/Mottie/Misc-userscripts/master/cryptokitty-rare-highlighter.user.js) to install from GitHub, or install from [GreasyFork](https://greasyfork.org/en/scripts/36269-cryptokitty-rare-highlighter) or [OpenUserJS](https://openuserjs.org/scripts/Mottie/Cryptokitty_rare_highlighter).
 
 ## Screenshot
 
 ### Before
 
-![](https://user-images.githubusercontent.com/136959/33856435-c873cf4e-de8d-11e7-8c52-e67bda1feadd.png)
+![](https://raw.githubusercontent.com/Mottie/Misc-userscripts/master/images/cryptokitties-before.png)
 
 ### After
 
-![](https://user-images.githubusercontent.com/136959/33856428-c4a37b26-de8d-11e7-9770-4a02608b3681.png)
+![](https://raw.githubusercontent.com/Mottie/Misc-userscripts/master/images/cryptokitties-after.png)
 
 ## Change Log
+
+### Version 1.0.0
+
+* Add build process & update for new layout.
+* Update screenshots.
 
 ### Version 0.1.0
 
