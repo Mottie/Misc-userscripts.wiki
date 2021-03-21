@@ -9,6 +9,7 @@ A userscript that adds a copy code button to the greasyfork code page.
 
 ## Change Log
 
-### Version 0.1.0 (2021-03-21)
+### Version 0.1.0 &ndash; 0.1.1 (2021-03-21)
 
 * Initial commit.
+* Prevent duplicate buttons.
