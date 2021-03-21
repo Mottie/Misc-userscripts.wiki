@@ -1,4 +1,5 @@
 Go to the specific userscript page:
 
-* [[Greasy Fork Total Installs]]
 * [[Cryptokitty Rare Highlighter]]
+* [[Greasy Fork Copy Code]]
+* [[Greasy Fork Total Installs]]
